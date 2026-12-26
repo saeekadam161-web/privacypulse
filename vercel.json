@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "functions": {
+    "api/*.php": {
+      "runtime": "vercel-php@0.9.0"
+    }
+  },
+  "routes": [
+    { "src": "/assets/(.*)", "dest": "/assets/$1" },
+    { "src": "/setup\\.php", "dest": "/api/setup.php" },
+    { "src": "/(.*)", "dest": "/api/index.php" }
+  ],
+  "env": {
+    "DB_DRIVER": "sqlite",
+    "DB_SQLITE_PATH": "/tmp/data.sqlite"
+  }
+}
