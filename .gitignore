@@ -2,3 +2,5 @@ data.sqlite
 .vercel
 .env
 .env.*
+
+.vercel
